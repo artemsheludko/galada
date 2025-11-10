@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Style Guide
+title: Eventos
 permalink: /styleguide/
 image: 11.jpg
 ---
