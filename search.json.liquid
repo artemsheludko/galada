@@ -1,0 +1,17 @@
+---
+layout: none
+permalink: /feed.json
+---
+
+[
+  {% assign posts = site.posts | sort: 'date' | reverse %}
+  {% for post in posts %}
+  {
+    "title": {{ post.title | jsonify }},
+    "category": {{ post.category | jsonify }},
+    "tags": {{ post.tags | jsonify }},
+    "url": {{ post.url | absolute_url | jsonify }},
+    "date": {{ post.date | date_to_xmlschema | jsonify }}
+  }{% if forloop.last == false %},{% endif %}
+  {% endfor %}
+]
